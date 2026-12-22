@@ -1,3 +1,1 @@
-# app-ads.txt for mittel-miteru.github.io
-# Replace or add your Google AdMob publisher line below once your app is linked in AdMob:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-7982959407775181, DIRECT, f08c47fec0942fa0
